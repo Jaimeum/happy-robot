@@ -71,7 +71,7 @@ it never appears in anything the carrier could hear.
 ### b) The test suite
 
 ```bash
-docker compose run --rm tests                                    # all 71
+docker compose run --rm tests                                    # all 138
 docker compose run --rm tests python -m pytest tests/test_adversarial.py -v
 ```
 
@@ -269,7 +269,7 @@ one-replica constraint, and the post-deploy checks are in **`docs/DEPLOY.md`**.
 - Mocked handoff, correctly withheld on failed negotiations
 - Full audit trail per call
 - Ops dashboard with the northstar KPIs
-- 71 tests, containerised, one command to run
+- 138 tests, containerised, one command to run
 
 **Not done:**
 

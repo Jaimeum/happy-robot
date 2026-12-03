@@ -95,7 +95,7 @@ app/
   integrations/ FMCSA authority lookup
   security/     Bearer auth, rate-ceiling leak guard
   api/          Routes and request/response contracts
-tests/          71 tests: protocol, faults, policy, flow, adversarial
+tests/          138 tests: protocol, faults, policy, flow, adversarial
 scripts/        smoke.sh — end-to-end against the real upstreams
 docs/           Architecture, QA results and KPIs, platform setup
 ```
