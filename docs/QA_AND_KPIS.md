@@ -25,15 +25,18 @@ work rather than merely being present.
 
 ## Test suite
 
-78 tests, all passing. `docker compose run --rm tests`.
+138 tests, all passing. `docker compose run --rm tests`.
 
 | Module | Tests | Covers |
 |---|---|---|
+| `test_loads_normalisation.py` | 35 | Spoken state and pickup day mapped onto what the wire accepts |
 | `test_adversarial.py` | 20 | OTP bypass under seven framings, rate-ceiling extraction, round-limit evasion, state tampering |
+| `test_load_matching.py` | 18 | Load matching that cannot dead-end: widened search when the exact lane returns nothing |
 | `test_call_flow.py` | 17 | Happy path end to end, auth on every route, stage gating, degradation, edge cases |
 | `test_protocol_and_faults.py` | 14 | Wire codec, and all four injected fault shapes against a real misbehaving socket server |
 | `test_negotiation.py` | 13 | Policy engine: acceptance, counters, the three-round cap, ceiling invariants |
 | `test_leak_guard.py` | 9 | Response guard: nested fields, free text, thousands separators, carrier-named exemptions |
+| `test_integrity.py` | 7 | Integrity holes a widened search makes reachable, including two hard-rule breaches |
 | `test_validation_guidance.py` | 5 | Blank tool parameters return `agent_guidance` rather than a Pydantic dump |
 
 ### Standard scenarios
